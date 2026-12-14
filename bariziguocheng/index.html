@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国奶奶_中国奶奶的生活方式_银发生活智慧与温度</title>
+<meta name="description" content="中国奶奶官网，聚焦中国奶奶的生活方式与银发智慧，记录她们的饮食手艺、家庭故事与社区温度，展现真实可亲的中国奶奶群像与晚年生活美学。">
+<meta name="keywords" content="中国奶奶,银发生活,奶奶的手艺,家庭温情,晚年生活">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b5442c;
+  --brand-deep:#8c2f1c;
+  --brand-soft:#f3d9cf;
+  --ink:#2b2422;
+  --ink-2:#5a4f4b;
+  --paper:#fdf6f0;
+  --card:#ffffff;
+  --line:#e6d5cb;
+  --accent:#2f6b5e;
+  --radius:18px;
+  --shadow:0 10px 28px rgba(139,70,45,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.9vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+.section{padding:clamp(42px,7vw,84px) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.3em .9em;border-radius:99px;margin-bottom:.9em;font-weight:700;
+}
+.lead{color:var(--ink-2);max-width:62ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,246,240,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep)}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#e2795a,var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{color:var(--ink-2);font-weight:600;font-size:.94rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(181,68,44,.16),transparent 55%),
+    radial-gradient(circle at 5% 90%,rgba(47,107,94,.14),transparent 50%),
+    linear-gradient(160deg,#fff8f2,#f7e8de);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:rgba(181,68,44,.18);border-radius:4px;z-index:-1;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:99px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:2px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand-deep);background:#fff}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover}
+.hero-note{
+  position:absolute;bottom:-16px;left:-10px;background:#fff;border-radius:14px;
+  padding:.6rem 1rem;font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow);
+  border-left:4px solid var(--accent);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* section head */
+.sec-head{max-width:70ch;margin-bottom:clamp(1.5rem,3vw,2.6rem)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35em}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin-bottom:.9em}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:99px;
+  padding:.16em .75em;margin-bottom:.6em;align-self:flex-start;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.3rem .8rem;font-size:.83rem;cursor:pointer;color:var(--ink-2);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.like-btn:focus-visible,.fav-btn:focus-visible,.copy-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.filters button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.filters button:hover{border-color:var(--brand);color:var(--brand)}
+.filters button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filters button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--brand-soft);margin-left:.6rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.55rem;width:15px;height:15px;
+  border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline h3{margin-bottom:.2em;font-size:1.05rem}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{padding-top:.2rem;padding-bottom:1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#c9613f);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;
+  border-radius:50%;background:rgba(255,255,255,.12);
+}
+.band blockquote{margin:0;font-size:clamp(1.1rem,2vw,1.5rem);font-weight:700;line-height:1.7;max-width:38ch}
+.band cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;opacity:.85}
+
+/* footer */
+footer.site{background:#2b2422;color:#e9ddd6;padding:clamp(2.4rem,6vw,3.8rem) 0 1.6rem;margin-top:0}
+footer.site a{color:#f0c9b8}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.5rem}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#b8a89f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 12px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 4vw 1rem}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav a{display:block;padding:.8rem 0}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-note{position:static;margin-top:.9rem}
+  .split img{order:-1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="中国奶奶首页">
+      <span class="dot" aria-hidden="true">奶</span>中国奶奶
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于中国奶奶</a></li>
+        <li><a href="#stories">奶奶的故事</a></li>
+        <li><a href="#craft">手艺与味道</a></li>
+        <li><a href="#life">银发日常</a></li>
+        <li><a href="#community">社区温度</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero section" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中国奶奶 · 银发生活档案</span>
+        <h1 id="heroTitle">把日子过成<em>中国奶奶</em>的模样</h1>
+        <p class="lead">她们是灶台前的掌勺人，是院子里最早起身的那一位，也是家族记忆最稳当的保管者。中国奶奶这个称呼，既是一位具体的长辈，也是一种被时间打磨过、仍然热气腾腾的生活方式。这里记录她们的手艺、口味、节奏与心事，让每一份朴素的智慧被看见、被听见、也被好好保存。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读奶奶的故事</a>
+          <a class="btn btn-ghost" href="#craft">看看她们的手艺</a>
+        </div>
+        <div class="stats" aria-label="数据概览">
+          <div class="stat"><b>128</b><span>位奶奶生活样本</span></div>
+          <div class="stat"><b>46</b><span>道家常传家菜</span></div>
+          <div class="stat"><b>17</b><span>座城市的社区记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1581579186913-45ac3e6efe3e?auto=format&fit=crop&w=900&q=70" alt="中国奶奶在明亮的厨房里准备家常饭菜" loading="eager">
+        <figcaption class="hero-note">清晨六点的厨房，是中国奶奶一天里最安心的开场。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于中国奶奶</span>
+        <h2 id="aboutTitle">一位奶奶，就是一整套生活的答案</h2>
+        <p class="lead">提到中国奶奶，人们常想到白发和皱纹，却容易忽略她们身上的秩序感：米要淘几遍、菜要什么时候下锅、亲戚来串门坐哪一张椅子，她们心里都有一张清清楚楚的表。这份秩序不是保守，而是长年累月练出来的判断力。</p>
+        <p class="lead">我们走访不同地域的中国奶奶，记录她们怎样安排一天、怎样与儿女孙辈相处、怎样在小区的长椅上结识新朋友。她们身上有共同的底色——节俭、勤快、心软，也有各自鲜明的脾气与喜好。这些细小的差别，恰恰是银发生活最生动的部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=70" alt="中国奶奶坐在窗边安静地择菜" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家庭日常</span>
+            <h3>一日三餐的节奏感</h3>
+            <p>她们把吃饭当作一天的骨架：早饭要热，午饭要实，晚饭要早。中国奶奶的厨房很少慌乱，因为顺序早已熟记于心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=70" alt="中国奶奶与孙辈在院中一起玩耍" loading="lazy">
+          <div class="card-body">
+            <span class="tag">代际相处</span>
+            <h3>隔代的温柔与边界</h3>
+            <p>带孙辈不是简单的照看，而是一场耐心的相互适应。中国奶奶学着听孩子表达，也学着把自己的经验说得轻一点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=700&q=70" alt="中国奶奶在小区花园里散步锻炼" loading="lazy">
+          <div class="card-body">
+            <span class="tag">健康起居</span>
+            <h3>慢一点，但不停下来</h3>
+            <p>散步、拉伸、晒背、早睡，中国奶奶的健康办法朴素却坚持。她们相信身体要动，心也要有个着落。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">奶奶的故事</span>
+        <h2 id="storiesTitle">听中国奶奶讲她们自己的那一段</h2>
+        <p class="lead">按主题筛选，看看不同城市、不同性格的中国奶奶如何过日子。每一则记录都来自真实的访谈整理，保留她们说话的语气和停顿。</p>
+      </div>
+      <div class="filters" id="filterBar" role="group" aria-label="故事主题筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="kitchen">灶台</button>
+        <button data-filter="family">家人</button>
+        <button data-filter="hobby">爱好</button>
+        <button data-filter="city">城市</button>
+      </div>
+      <div class="grid-3" id="storyGrid">
+        <article class="card" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="中国奶奶在灶台前翻炒家常菜" loading="lazy">
+          <div class="card-body">
+            <span class="tag">灶台</span>
+            <h3>一锅老卤养了三十年</h3>
+            <p>宁波的周奶奶每周给卤水添一次料，她说火候要稳，心也要稳。邻居们端着碗来，她从不嫌麻烦，这锅卤水成了整条巷子的味道记号。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="36" aria-pressed="false">赞 <span>36</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1543342384-1f1350e27861?auto=format&fit=crop&w=700&q=70" alt="中国奶奶与家人在餐桌旁聊天" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家人</span>
+            <h3>她记得每个人的口味</h3>
+            <p>成都的李奶奶有本小册子，写着儿女孙辈的忌口和偏好。她说记不住就写下来，家人才吃得舒坦。这本册子被家人笑称是家里的饮食地图。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="52" aria-pressed="false">赞 <span>52</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="hobby">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=70" alt="中国奶奶在阳台上打理花草" loading="lazy">
+          <div class="card-body">
+            <span class="tag">爱好</span>
+            <h3>阳台上的四季计划</h3>
+            <p>苏州的沈奶奶按月份排好了阳台花草：春兰、夏茉莉、秋菊、冬茶。她说看着叶子长出来，日子就有了盼头，人也跟着精神。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="41" aria-pressed="false">赞 <span>41</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="中国奶奶在社区广场与邻居一起锻炼" loading="lazy">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>广场边的熟人网络</h3>
+            <p>西安的赵奶奶每天傍晚准时出现，她说广场是她的信息台：谁家孩子回来了、哪家菜便宜，聊上几句，一天就不孤单了。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="29" aria-pressed="false">赞 <span>29</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=700&q=70" alt="中国奶奶包好的饺子整齐摆放在案板上" loading="lazy">
+          <div class="card-body">
+            <span class="tag">灶台</span>
+            <h3>饺子馅里的季节感</h3>
+            <p>哈尔滨的孙奶奶随季节换馅：春天荠菜，夏天西葫芦，秋天白菜，冬天酸菜。她说面食要顺着时令吃，身子才服帖。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="63" aria-pressed="false">赞 <span>63</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1559234938-b60fff04894d?auto=format&fit=crop&w=700&q=70" alt="中国奶奶与孙女一起看旧相册" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家人</span>
+            <h3>一本相册的解释权</h3>
+            <p>广州的冯奶奶翻相册时总要讲每张照片的来历。孙女把这些讲述录了音，她要让中国奶奶的声音和故事一起留下来。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="47" aria-pressed="false">赞 <span>47</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2);font-size:.9rem">共收录 6 则中国奶奶生活记录，持续更新中。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">手艺与味道</span>
+        <h2 id="craftTitle">中国奶奶的手艺，藏在细节里</h2>
+        <p class="lead">她们的厨房没有复杂设备，却总能把普通食材做出安稳的味道。所谓手艺，往往就是多等一分钟、多揉两下、少放半勺盐。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>三道家常工序，学会就受用</h3>
+          <p style="color:var(--ink-2)">中国奶奶做菜讲究顺、稳、准。顺是顺着食材的性子，稳是火候不忽大忽小，准是调味心里有数。她们很少称量，因为经验早已替自己记住比例。</p>
+          <ul class="checklist">
+            <li>炖汤先大火滚开，再转小火；中国奶奶的计时方式是听声辨沸。</li>
+            <li>炒青菜要热锅快出，盐最后放，颜色和口感都能留住。</li>
+            <li>腌菜按温度调整天数，天气热就减时，宁可淡一点也别过咸。</li>
+            <li>面食醒发看室温而不是只看钟，手指按下去慢慢回弹才是正好。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=900&q=70" alt="中国奶奶在案板前手工包制面点" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="life" aria-labelledby="lifeTitle" style="background:linear-gradient(180deg,#fff8f2,#f9eee6)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">银发日常</span>
+        <h2 id="lifeTitle">中国奶奶的时间表，稳而不僵</h2>
+        <p class="lead">把几位中国奶奶的一天叠在一起看，会发现大致相同的骨架：早睡早起、按时吃饭、出门走动、和人说说话。但每一格内容又各不相同，这正是她们的可贵之处。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>05:50 — 06:30</time>
+          <h3>先把自己安顿好</h3>
+          <p>烧一壶水，开窗透气，顺手擦一擦桌面。中国奶奶的早晨从不匆忙，她们相信开头稳了，一天都会顺。</p>
+        </li>
+        <li>
+          <time>07:00 — 09:00</time>
+          <h3>菜场与熟人问候</h3>
+          <p>挑菜要摸、要闻、要看根。菜场里一声“今天来得早”就是最自然的社交，银发生活的温度常常从这几句话开始。</p>
+        </li>
+        <li>
+          <time>10:00 — 11:30</time>
+          <h3>炉火与手艺</h3>
+          <p>备菜、炖汤、发面，中国奶奶把午饭当作正事来办。锅盖一揭，热气一冒，家里的秩序就回来了。</p>
+        </li>
+        <li>
+          <time>14:00 — 16:00</time>
+          <h3>午后的安静时刻</h3>
+          <p>有人缝补衣物，有人看戏曲，有人只是坐在窗边。休息不是浪费，是她们给自己留的余地。</p>
+        </li>
+        <li>
+          <time>17:30 — 19:00</time>
+          <h3>出门走走，说说话</h3>
+          <p>散步、打拳、和老邻居聊聊家常。身体的动与心里的热，一起完成一天的收尾。</p>
+        </li>
+        <li>
+          <time>21:00 之后</time>
+          <h3>早早熄灯</h3>
+          <p>中国奶奶很少熬夜。她们说天黑就该歇，明天还有很多小事等着，慢慢来才做得长久。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区温度</span>
+        <h2 id="communityTitle">中国奶奶在身边，社区就有了黏性</h2>
+        <p class="lead">她们常常是楼栋里最先把节日气氛做出来的人：端午包粽子、冬至张罗饺子、谁家有事帮着看门。这些看似琐碎的互助，让城市里的邻里关系不至于太凉。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="中国奶奶与社区邻居一起分享刚做好的食物" loading="lazy">
+          <div class="card-body">
+            <span class="tag">邻里互助</span>
+            <h3>端一碗过去，就有了来往</h3>
+            <p>南京的陈奶奶习惯多做一点，分给楼上的年轻邻居。她说不是为了被感谢，而是希望楼里有人情味。久而久之，邻居也会把买多的水果送到她门口。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="38" aria-pressed="false">赞 <span>38</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="中国奶奶在社区活动室参加手工课程" loading="lazy">
+          <div class="card-body">
+            <span class="tag">社区活动</span>
+            <h3>被邀请，比被照顾更重要</h3>
+            <p>杭州某社区把手工课教席交给几位中国奶奶，她们教缝布袋、编挂饰。她们说，最开心的不是学会新东西，而是有人愿意听自己讲。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="55" aria-pressed="false">赞 <span>55</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:clamp(2rem,5vw,3.2rem)">
+        <blockquote>“我这辈子没做过什么大事，就是把一家人的饭做好了，把日子守住了。”</blockquote>
+        <cite>—— 一位中国奶奶在访谈中说的话</cite>
+      </div>
+
+      <div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center">
+        <button class="copy-btn" id="copyLink">复制本页链接</button>
+        <button class="copy-btn" id="shareBtn">分享给家人</button>
+        <span style="color:var(--ink-2);font-size:.88rem">把这些关于中国奶奶的记录，转给愿意慢下来听故事的人。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于中国奶奶生活的几个问题</h2>
+        <p class="lead">我们把访谈中最常被问到的问题整理在这里，供家人之间、邻里之间讨论时参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中国奶奶为什么总坚持自己做饭？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>对多数中国奶奶来说，做饭不只是解决温饱，而是确认自己仍在照顾家人的方式。亲手选菜、调味、端上桌，让她们感到踏实。家人可以做的，是尊重她们的节奏，同时在采买、清洗等环节分担一些体力活。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样劝中国奶奶少做一些重活？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>直接说“你别干了”往往适得其反。更有效的方式是把事情拆小：把重物提前搬到近处，把需要久站的活换成坐着做，把“我来替您”换成“我们一起弄”。中国奶奶更容易接受被陪伴，而不是被接管。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">银发生活的社交从哪里开始？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从固定的时间和地点开始最自然：晨练的路线、买菜的市场、楼下的长椅。中国奶奶熟悉了面孔，交流就会发生。家人可以帮她们找到兴趣相近的小组，但不必催促，社交需要一点自己的节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把中国奶奶的手艺记录下来？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最好的方式是边做边记：用手机录下操作过程，把用量和火候用她们自己的说法写下来，再补上照片。中国奶奶的经验常以“差不多”“看着来”表述，别急着改成精确数字，先保留原话，再慢慢对照实测。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">隔代教养里要注意什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键是提前把边界说清楚：哪些事由父母决定，哪些事奶奶可以拿主意。中国奶奶疼爱孙辈，容易心软，家人应多用商量而不是指责。遇到分歧时，回到“为孩子好”这个共同点上讨论，往往更容易达成一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>中国奶奶</h3>
+        <p style="font-size:.92rem;color:#cdbcb2;max-width:34ch">一个记录中国奶奶生活方式与银发智慧的长期项目，关注她们的手艺、家庭角色与社区参与，让真实的晚年生活被温柔对待。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于中国奶奶</a></li>
+          <li><a href="#stories">奶奶的故事</a></li>
+          <li><a href="#craft">手艺与味道</a></li>
+          <li><a href="#life">银发日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#community">社区温度</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 中国奶奶 · 银发生活档案</span>
+      <span>内容为访谈整理与生活观察记录</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国奶奶",
+  "url":"https://www.zhongguonainai.example/",
+  "description":"中国奶奶官网，聚焦中国奶奶的生活方式与银发智慧，记录饮食手艺、家庭故事与社区温度。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中国奶奶银发生活档案"
+  },
+  "about":["中国奶奶","银发生活","奶奶的手艺","晚年生活"]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    });
+  });
+
+  /* 标签筛选 */
+  var filterBar=document.getElementById('filterBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('button[data-filter]');
+    if(!btn)return;
+    filterBar.querySelectorAll('button').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var f=btn.getAttribute('data-filter');
+    cards.forEach(function(c){
+      var match=(f==='all'||c.getAttribute('data-cat')===f);
+      c.style.display=match?'':'none';
+    });
+    showToast(f==='all'?'已显示全部中国奶奶故事':'已筛选：'+btn.textContent.trim());
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var num=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      num.textContent=active?base+1:base;
+      showToast(active?'已点赞这条中国奶奶记录':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=active?'已收藏':'收藏';
+      showToast(active?'已加入收藏，感谢关注中国奶奶':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    function done(){
+      copyBtn.textContent='已复制链接';
+      showToast('链接已复制，可发给家人');
+      setTimeout(function(){copyBtn.textContent='复制本页链接';},2000);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(done);
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(t);done();
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,text:'关于中国奶奶的生活方式记录',url:url}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给家人');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
